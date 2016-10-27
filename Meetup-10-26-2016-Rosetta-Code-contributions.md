@@ -1,0 +1,8 @@
+- http://rosettacode.org/wiki/Accumulator_factory#Elixir
+- http://rosettacode.org/wiki/Averages/Mean_angle#Elixir
+- http://rosettacode.org/wiki/CSV_data_manipulation#Elixir
+- http://rosettacode.org/wiki/Call_a_function#Elixir
+- http://rosettacode.org/wiki/Call_an_object_method#Elixir
+- http://rosettacode.org/wiki/Concurrent_computing#Elixir
+- http://rosettacode.org/wiki/Create_a_two-dimensional_array_at_runtime#Elixir
+- http://rosettacode.org/wiki/Sockets#Elixir
